@@ -1,0 +1,78 @@
+As parsing of ID3v2 frames is work in progress, this is a list of those frames which are (not)
+supported in the current revision. Further details may be found in the
+[ID3 tag version 2.3.0 standard](http://id3.org/id3v2.3.0)
+
+- [ ] `AENC` Audio encryption
+- [ ] `APIC` Attached picture
+- [x] `COMM` Comments
+- [ ] `COMR` Commercial frame
+- [ ] `ENCR` Encryption method registration
+- [ ] `EQUA` Equalization
+- [ ] `ETCO` Event timing codes
+- [ ] `GEOB` General encapsulated object
+- [ ] `GRID` Group identification registration
+- [ ] `IPLS` Involved people list
+- [ ] `LINK` Linked information
+- [ ] `MCDI` Music CD identifier
+- [ ] `MLLT` MPEG location lookup table
+- [ ] `OWNE` Ownership frame
+- [ ] `PRIV` Private frame
+- [ ] `PCNT` Play counter
+- [ ] `POPM` Popularimeter
+- [ ] `POSS` Position synchronisation frame
+- [ ] `RBUF` Recommended buffer size
+- [ ] `RVAD` Relative volume adjustment
+- [ ] `RVRB` Reverb
+- [ ] `SYLT` Synchronized lyric/text
+- [ ] `SYTC` Synchronized tempo codes
+- [x] `TALB` Album/Movie/Show title
+- [x] `TBPM` BPM (beats per minute)
+- [x] `TCOM` Composer
+- [x] `TCON` Content type
+- [x] `TCOP` Copyright message
+- [x] `TDAT` Date
+- [x] `TDLY` Playlist delay
+- [x] `TENC` Encoded by
+- [x] `TEXT` Lyricist/Text writer
+- [x] `TFLT` File type
+- [x] `TIME` Time
+- [x] `TIT1` Content group description
+- [x] `TIT2` Title/songname/content description
+- [x] `TIT3` Subtitle/Description refinement
+- [x] `TKEY` Initial key
+- [x] `TLAN` Language(s)
+- [x] `TLEN` Length
+- [x] `TMED` Media type
+- [x] `TOAL` Original album/movie/show title
+- [x] `TOFN` Original filename
+- [x] `TOLY` Original lyricist(s)/text writer(s)
+- [x] `TOPE` Original artist(s)/performer(s)
+- [x] `TORY` Original release year
+- [x] `TOWN` File owner/licensee
+- [x] `TPE1` Lead performer(s)/Soloist(s)
+- [x] `TPE2` Band/orchestra/accompaniment
+- [x] `TPE3` Conductor/performer refinement
+- [x] `TPE4` Interpreted, remixed, or otherwise modified by
+- [x] `TPOS` Part of a set
+- [x] `TPUB` Publisher
+- [x] `TRCK` Track number/Position in set
+- [x] `TRDA` Recording dates
+- [x] `TRSN` Internet radio station name
+- [x] `TRSO` Internet radio station owner
+- [x] `TSIZ` Size
+- [x] `TSRC` ISRC (international standard recording code)
+- [x] `TSSE` Software/Hardware and settings used for encoding
+- [x] `TYER` Year
+- [x] `TXXX` User defined text information frame
+- [x] `UFID` Unique file identifier
+- [ ] `USER` Terms of use
+- [ ] `USLT` Unsychronized lyric/text transcription
+- [x] `WCOM` Commercial information
+- [x] `WCOP` Copyright/Legal information
+- [x] `WOAF` Official audio file webpage
+- [x] `WOAR` Official artist/performer webpage
+- [x] `WOAS` Official audio source webpage
+- [x] `WORS` Official internet radio station homepage
+- [x] `WPAY` Payment
+- [x] `WPUB` Publishers official webpage
+- [x] `WXXX` User defined URL link frame
