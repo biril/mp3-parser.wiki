@@ -65,7 +65,7 @@ supported in the current revision. Further details may be found in the
 - [x] `TYER` Year
 - [x] `TXXX` User defined text information frame
 - [x] `UFID` Unique file identifier
-- [ ] `USER` Terms of use
+- [x] `USER` Terms of use
 - [ ] `USLT` Unsychronized lyric/text transcription
 - [x] `WCOM` Commercial information
 - [x] `WCOP` Copyright/Legal information
