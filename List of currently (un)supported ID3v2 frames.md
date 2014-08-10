@@ -11,7 +11,7 @@ supported in the current revision. Further details may be found in the
 - [ ] `ETCO` Event timing codes
 - [ ] `GEOB` General encapsulated object
 - [ ] `GRID` Group identification registration
-- [ ] `IPLS` Involved people list
+- [x] `IPLS` Involved people list
 - [ ] `LINK` Linked information
 - [ ] `MCDI` Music CD identifier
 - [ ] `MLLT` MPEG location lookup table
