@@ -17,8 +17,8 @@ supported in the current revision. Further details may be found in the
 - [ ] `MLLT` MPEG location lookup table
 - [ ] `OWNE` Ownership frame
 - [ ] `PRIV` Private frame
-- [ ] `PCNT` Play counter
-- [ ] `POPM` Popularimeter
+- [x] `PCNT` Play counter
+- [x] `POPM` Popularimeter
 - [ ] `POSS` Position synchronisation frame
 - [ ] `RBUF` Recommended buffer size
 - [ ] `RVAD` Relative volume adjustment
