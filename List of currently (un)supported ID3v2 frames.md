@@ -3,7 +3,7 @@ supported in the current revision. Further details may be found in the
 [ID3 tag version 2.3.0 standard](http://id3.org/id3v2.3.0)
 
 - [ ] `AENC` Audio encryption
-- [ ] `APIC` Attached picture
+- [x] `APIC` Attached picture
 - [x] `COMM` Comments
 - [ ] `COMR` Commercial frame
 - [ ] `ENCR` Encryption method registration
