@@ -1,6 +1,6 @@
 As parsing of ID3v2 frames is work in progress, this is a list of those frames which are (not)
 supported in the current revision. Further details may be found in the
-[ID3 tag version 2.3.0 standard](http://id3.org/id3v2.3.0).
+[ID3 tag version 2.3.0 standard](http://id3.org/id3v2.3.0). Specifically the `CHAP` and `CTOC` frames are defined in the [ID3v2 Chapter Frame Addendum](http://id3.org/id3v2-chapters-1.0).
 
 - [ ] `AENC` Audio encryption
 - [x] `APIC` Attached picture
@@ -76,3 +76,5 @@ supported in the current revision. Further details may be found in the
 - [x] `WPAY` Payment
 - [x] `WPUB` Publishers official webpage
 - [x] `WXXX` User defined URL link frame
+- [ ] `CHAP` Chapter
+- [ ] `CTOC` Table of contents
