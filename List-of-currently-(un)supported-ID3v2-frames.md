@@ -76,5 +76,5 @@ supported in the current revision. Further details may be found in the
 - [x] `WPAY` Payment
 - [x] `WPUB` Publishers official webpage
 - [x] `WXXX` User defined URL link frame
-- [ ] `CHAP` Chapter
+- [x] `CHAP` Chapter
 - [ ] `CTOC` Table of contents
