@@ -1,6 +1,6 @@
 As parsing of ID3v2 frames is work in progress, this is a list of those frames which are (not)
 supported in the current revision. Further details may be found in the
-[ID3 tag version 2.3.0 standard](http://id3.org/id3v2.3.0)
+[ID3 tag version 2.3.0 standard](http://id3.org/id3v2.3.0).
 
 - [ ] `AENC` Audio encryption
 - [x] `APIC` Attached picture
